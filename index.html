@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- HTML is the SKELETON of your site: it holds the words and boxes.
+     Text between these arrow marks is a comment. The browser ignores it. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the site fit phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- The name shown on the browser tab. CHANGE ME -->
+  <title>Your Name | Portfolio</title>
+  <!-- Connects the CSS file (colors and design) -->
+  <link rel="stylesheet" href="style.css">
+  <!-- If JavaScript is turned off, hide the loader and show every section -->
+  <noscript><style>#loader { display: none; } .panel { display: block; }</style></noscript>
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader">
+    <div class="loader-logo">YN</div> <!-- CHANGE ME: your initials -->
+    <div class="loader-bar"><div id="loader-fill"></div></div>
+    <p id="loader-text">Starting up... 0%</p>
+  </div>
+
+  <!-- ========== TOP MENU ========== -->
+  <header>
+    <span class="brand">Your Name</span> <!-- CHANGE ME -->
+    <nav>
+      <!-- data-tab must match the id of a section below -->
+      <button class="tab active" data-tab="about">About</button>
+      <button class="tab" data-tab="portfolio">Portfolio</button>
+      <button class="tab" data-tab="extra">Extra</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== ABOUT TAB ========== -->
+    <section id="about" class="panel active">
+      <p class="small-title">Hello, I'm</p>
+      <h1>Your Name</h1> <!-- CHANGE ME -->
+      <!-- The typing animation appears here. Edit the words in script.js -->
+      <h2><span id="typing"></span><span class="cursor">|</span></h2>
+      <p>Write two or three sentences about yourself here: who you are,
+         what you enjoy building, and what you are learning now.</p>
+
+      <h3>Skills</h3>
+      <ul class="skills">
+        <!-- Each <li> is one skill. Copy a line to add more -->
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+
+      <h3>Contact</h3>
+      <p>
+        <!-- CHANGE ME: your real email and GitHub username -->
+        <a href="mailto:you@example.com">Email me</a> &middot;
+        <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </section>
+
+    <!-- ========== PORTFOLIO TAB ========== -->
+    <section id="portfolio" class="panel">
+      <h2>My Projects</h2>
+      <p>Click a card to see more.</p>
+      <!-- The cards are created by script.js, so edit your projects there -->
+      <div id="project-list" class="grid"></div>
+    </section>
+
+    <!-- ========== EXTRA TAB (put anything here) ========== -->
+    <section id="extra" class="panel">
+      <h2>Extra</h2>
+      <div class="grid">
+        <!-- One box. Copy from <div class="card"> to </div> to add another -->
+        <div class="card">
+          <h3>Hobbies</h3>
+          <p>Write about your hobbies here.</p>
+        </div>
+        <div class="card">
+          <h3>Certificates</h3>
+          <p>List your achievements here.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year"></span> Your Name</footer> <!-- CHANGE ME -->
+
+  <!-- Connects the JavaScript file. Keep it at the bottom -->
+  <script src="script.js"></script>
+</body>
+</html>

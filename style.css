@@ -1,0 +1,166 @@
+/* CSS is the LOOK of your site: colors, sizes, spacing, animation.
+   Comments sit between slash-star marks, like this one. */
+
+/* ===== COLORS: change these to recolor the whole site ===== */
+:root {
+  --background: #121217;   /* page color (charcoal) */
+  --card: #1c1c25;         /* box color */
+  --accent: #a855f7;       /* main purple */
+  --accent-soft: #c4a1ff;  /* light purple */
+  --text: #ececf1;         /* main text */
+  --muted: #a1a1b3;        /* softer text */
+}
+
+/* Basic reset for every element */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, sans-serif; /* the font */
+  line-height: 1.6;                               /* space between lines */
+  min-height: 100vh;                              /* at least full screen */
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== LOADING SCREEN ===== */
+#loader {
+  position: fixed;          /* stays on top of the page */
+  inset: 0;                 /* covers the whole screen */
+  z-index: 10;              /* above everything else */
+  background: var(--background);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  transition: opacity 0.6s, visibility 0.6s; /* smooth fade out */
+}
+#loader.hidden { opacity: 0; visibility: hidden; }
+
+.loader-logo {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 6px;
+  color: var(--accent-soft);
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+@keyframes glow {
+  from { text-shadow: 0 0 5px var(--accent); }
+  to   { text-shadow: 0 0 30px var(--accent); }
+}
+
+.loader-bar {
+  width: 240px;
+  height: 4px;
+  background: var(--card);
+  border-radius: 4px;
+  overflow: hidden;
+}
+#loader-fill {
+  width: 0%;                /* JavaScript increases this */
+  height: 100%;
+  background: var(--accent);
+  box-shadow: 0 0 12px var(--accent);
+}
+#loader-text { color: var(--muted); font-size: 0.85rem; }
+
+/* ===== TOP MENU ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;          /* wraps on small screens */
+  gap: 12px;
+  padding: 18px 8%;
+  border-bottom: 1px solid #2a2a36;
+}
+.brand { font-weight: 700; font-size: 1.2rem; }
+nav { display: flex; gap: 8px; }
+
+.tab {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid transparent;
+  border-radius: 20px;      /* rounded corners */
+  padding: 8px 16px;
+  font: inherit;
+  cursor: pointer;          /* hand icon on hover */
+  transition: 0.3s;
+}
+.tab:hover { color: var(--text); }
+.tab.active {               /* the tab you are on */
+  color: var(--text);
+  border-color: var(--accent);
+  box-shadow: 0 0 14px rgba(168, 85, 247, 0.4);
+}
+
+/* ===== CONTENT ===== */
+main {
+  flex: 1;                  /* pushes the footer to the bottom */
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;           /* centers the content */
+  padding: 50px 24px;
+}
+.panel { display: none; }   /* tabs are hidden... */
+.panel.active {             /* ...except the active one */
+  display: block;
+  animation: fadeIn 0.5s;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+h1 { font-size: 2.8rem; line-height: 1.2; }
+h2 { color: var(--accent-soft); margin-bottom: 12px; }
+h3 { margin: 28px 0 10px; }
+p  { color: var(--muted); }
+a  { color: var(--accent-soft); }
+.small-title { color: var(--accent); letter-spacing: 2px; }
+
+.cursor { animation: blink 0.8s steps(2) infinite; }
+@keyframes blink { to { opacity: 0; } }
+
+.skills { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
+.skills li {
+  background: var(--card);
+  border: 1px solid #33333f;
+  border-radius: 8px;
+  padding: 6px 14px;
+}
+
+/* ===== CARDS ===== */
+.grid {
+  display: grid;
+  /* as many columns as fit, each at least 220px wide */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid #2a2a36;
+  border-radius: 14px;
+  padding: 22px;
+  transition: 0.3s;
+}
+.card:hover {               /* lifts and glows on hover */
+  transform: translateY(-5px);
+  border-color: var(--accent);
+  box-shadow: 0 8px 24px rgba(168, 85, 247, 0.2);
+}
+.card h3 { margin-top: 0; }
+
+/* Project cards are clickable buttons */
+button.card { color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+button.card span { display: block; color: var(--muted); }
+.card .details { display: none; margin-top: 12px; color: var(--accent-soft); }
+.card.open .details { display: block; }
+.project-link { display: inline-block; margin-top: 8px; }
+.project { display: flex; flex-direction: column; align-items: flex-start; }
+.project button.card { width: 100%; flex: 1; }
+
+footer { text-align: center; color: var(--muted); padding: 20px; font-size: 0.85rem; }
