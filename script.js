@@ -9,12 +9,6 @@ const roles = ["1st Year Student", "Web Design Learner", "Debugger"];
 // Your projects. To add one, copy from { to }, and paste it below.
 const projects = [
   {
-    name: "Portfolio Website",
-    summary: "The site you are looking at.",
-    details: "Built with HTML, CSS and JavaScript.",
-    link: "https://github.com/your-username"   // CHANGE ME
-  },
-  {
     name: "2D Array Sums",
     summary: "Java: row, column and diagonal totals.",
     details: "Reads 9 numbers into a 3x3 grid using nested loops.",
