@@ -164,3 +164,17 @@ button.card span { display: block; color: var(--muted); }
 .project button.card { width: 100%; flex: 1; }
 
 footer { text-align: center; color: var(--muted); padding: 20px; font-size: 0.85rem; }
+
+/* ===== BACKGROUND PHOTO ===== */
+body {
+  background:
+    /* dark layer over the photo so the text stays readable.
+       Last number = darkness: 0 is clear, 1 is solid */
+    linear-gradient(rgba(18, 18, 23, 0.8), rgba(18, 18, 23, 0.8)),
+    /* your photo: change the file name here */
+    url("background.jpg")
+    center / cover      /* centered, fills the whole screen */
+    no-repeat           /* don't tile it */
+    fixed;              /* stays still while you scroll */
+  background-color: var(--background); /* backup color */
+}
