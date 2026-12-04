@@ -10,15 +10,33 @@ const roles = ["1st Year Student", "Web Design Learner", "Debugger"];
 const projects = [
   {
     name: "Portfolio Website",
-    summary: "This is my very first code assignment in java",
-    details: "Built with Java in vscode.",
-    link: "Upcoming"   // CHANGE ME
+    summary: "The site you are looking at.",
+    details: "Built with HTML, CSS and JavaScript.",
+    link: "https://github.com/your-username"   // CHANGE ME
   },
   {
-    name: "Project Two",
-    summary: "This is the 2nd portfolio",
-    details: "This was made using java language in vscode.",
-    link: "Upcoming"
+    name: "2D Array Sums",
+    summary: "Java: row, column and diagonal totals.",
+    details: "Reads 9 numbers into a 3x3 grid using nested loops.",
+    link: "projects/twoDim.java"
+  },
+  {
+    name: "3D Array Total",
+    summary: "Java: counts and adds values in a 3D array.",
+    details: "Takes 8 numbers across 2 layers, with a try-again option.",
+    link: "projects/threeDim.java"
+  },
+  {
+    name: "Grade Computation",
+    summary: "Java: averages three grades.",
+    details: "Uses methods to show the average, letter grade and pass or fail.",
+    link: "projects/GradeComputation.java"
+  },
+  {
+    name: "Recursion Samples",
+    summary: "Java: methods that call themselves.",
+    details: "Countdown, sum, product and Fibonacci examples.",
+    link: "projects/JusRecursion.java"
   }
 ];
 
