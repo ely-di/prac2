@@ -4,21 +4,21 @@
 // ===== EDIT YOUR CONTENT HERE =====
 
 // Words typed out under your name. Keep the quotes and commas.
-const roles = ["Aspiring Developer", "Web Design Learner", "Problem Solver"];
+const roles = ["1st Year Student", "Web Design Learner", "Debugger"];
 
 // Your projects. To add one, copy from { to }, and paste it below.
 const projects = [
   {
     name: "Portfolio Website",
-    summary: "The site you are looking at.",
-    details: "Built with HTML, CSS and JavaScript.",
-    link: "https://github.com/your-username"   // CHANGE ME
+    summary: "This is my very first code assignment in java",
+    details: "Built with Java in vscode.",
+    link: "Upcoming"   // CHANGE ME
   },
   {
     name: "Project Two",
-    summary: "A short description.",
-    details: "What you used and what you learned.",
-    link: "https://github.com/your-username"
+    summary: "This is the 2nd portfolio",
+    details: "This was made using java language in vscode.",
+    link: "Upcoming"
   }
 ];
 
