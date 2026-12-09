@@ -89,3 +89,31 @@ public class GradeComputation {
     }
      
 }
+
+
+Possible Output:
+
+Enter Student Number: 101011
+Enter Student Name: Ely
+Enter Course: BSIT
+Enter Year Level: 1
+
+-----------------------------------------------
+Student Number: 101011
+Student Name: Ely
+Course: BSIT
+Year Level: 1
+-----------------------------------------------
+-----------------------------------------------
+Enter Grade 1: 99
+Enter Grade 2: 95
+Enter Grade 3: 85
+-----------------------------------------------
+
+-----------------------------------------------
+Average is 93.0
+Equivalent Grade is A
+Remarks is Passed
+-----------------------------------------------
+
+[Program finished]
