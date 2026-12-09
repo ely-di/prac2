@@ -38,3 +38,50 @@ public class threeDim {
 }
     }
 
+
+
+Possible Output:
+
+Enter the values for 3D Array
+
+Layer[0]: 1
+
+Elements[0][0][0]: 1
+Elements[0][0][1]: 2
+Elements[0][1][0]: 3
+Elements[0][1][1]: 4
+
+Layer[1]: 2
+
+Elements[1][0][0]: 5
+Elements[1][0][1]: 6
+Elements[1][1][0]: 7
+Elements[1][1][1]: 8
+
+Array has 8 number of Elements
+The total is... 36
+
+Do you want to try again? [Y/N] = y
+Enter the values for 3D Array
+
+Layer[0]: 1
+
+Elements[0][0][0]: 9
+Elements[0][0][1]: 10
+Elements[0][1][0]: 11
+Elements[0][1][1]: 12
+
+Layer[1]: 2
+
+Elements[1][0][0]: 13
+Elements[1][0][1]: 14
+Elements[1][1][0]: 15
+Elements[1][1][1]: 16
+
+Array has 16 number of Elements
+The total is... 136
+
+Do you want to try again? [Y/N] = n
+Program Ended.
+
+[Program finished]
