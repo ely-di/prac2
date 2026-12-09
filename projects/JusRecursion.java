@@ -63,3 +63,24 @@ public class JusRecursion {
     }
 }
 }
+
+
+Possible Output:
+
+ Hi
+ Hi
+ Hi
+ Hi
+ Hi
+done
+
+ 5 4 3 2 1 done executing
+
+ done executing
+Sum: 14
+
+ done executing
+Product: 120
+
+ 0 1 1 2 3 5 8 13 21 34 55 89 144 233 377
+[Program finished]
