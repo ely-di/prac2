@@ -35,12 +35,7 @@ System.out.print("Column Sum: ");
       }
       
       int diagonalSum = 0, diagonalSum1 = 0;
-      //for (int R = 0; R < twoDim.length; R++) {
-           // for (int C = 0; C < twoDim[R].length; C++) {
-               // if (R ==C ) { 
-                  //  diagonalSum = diagonalSum + twoDim[R][C];
-                   // if ((R + C) == (twoDim.length - 1)) {
-                        //diagonalSum1 = diagonalSum1 + twoDim[R][C];
+      
                         for (int I = 0; I < 3; I++) {
                             diagonalSum += twoDim[I][I];
                             diagonalSum1 += twoDim[I][2 - I];
@@ -50,4 +45,37 @@ System.out.print("Column Sum: ");
                         System.out.println("Diagonal 1 Sum: " +diagonalSum1);
                     }
                 }
+
+
+Possible Output
+
+Input 9 Elements:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+Here are the Numbers and the required outputs:
+===============================================
+
+                        Row Sum:
+     1     2     3              6
+
+
+     4     5     6              15
+
+
+     7     8     9              24
+
+
+Column Sum:  12 15 18
+Diagonal Sum: 15
+Diagonal 1 Sum: 15
+
+[Program finished]
             
